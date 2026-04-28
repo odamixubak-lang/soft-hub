@@ -1,4 +1,5 @@
 /*! tailwindcss v4.2.4 | MIT License | https://tailwindcss.com */
+@layer properties;
 @layer theme, base, components, utilities;
 @layer theme {
   :root, :host {
@@ -6,6 +7,7 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --spacing: 0.25rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
   }
@@ -158,4 +160,205 @@
     display: none !important;
   }
 }
-@layer utilities;
+@layer utilities {
+  .m-auto {
+    margin: auto;
+  }
+  .flex {
+    display: flex;
+  }
+  .table {
+    display: table;
+  }
+  .h-\[1\] {
+    height: 1;
+  }
+  .h-\[10\] {
+    height: 10;
+  }
+  .h-\[100\] {
+    height: 100;
+  }
+  .h-\[100px\] {
+    height: 100px;
+  }
+  .h-\[100x\] {
+    height: 100x;
+  }
+  .h-\[100xp\] {
+    height: 100xp;
+  }
+  .h-screen {
+    height: 100vh;
+  }
+  .w-1 {
+    width: calc(var(--spacing) * 1);
+  }
+  .w-10 {
+    width: calc(var(--spacing) * 10);
+  }
+  .w-\[1-\] {
+    width: 1-;
+  }
+  .w-\[1\] {
+    width: 1;
+  }
+  .w-\[10\] {
+    width: 10;
+  }
+  .w-\[10p\] {
+    width: 10p;
+  }
+  .w-\[10px\] {
+    width: 10px;
+  }
+  .max-w-\[1\] {
+    max-width: 1;
+  }
+  .max-w-\[12\] {
+    max-width: 12;
+  }
+  .max-w-\[120\] {
+    max-width: 120;
+  }
+  .max-w-\[1200\] {
+    max-width: 1200;
+  }
+  .max-w-\[1200px\] {
+    max-width: 1200px;
+  }
+  .border-collapse {
+    border-collapse: collapse;
+  }
+  .resize {
+    resize: both;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .justify-baseline {
+    justify-content: baseline;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .bg-\[u\] {
+    background-color: u;
+  }
+  .bg-\[ur\] {
+    background-color: ur;
+  }
+  .bg-\[url\] {
+    background-color: url;
+  }
+  .bg-\[ut\] {
+    background-color: ut;
+  }
+  .bg-\[url\(\"\"\)\] {
+    background-image: url("");
+  }
+  .bg-\[url\(\'\'\)\] {
+    background-image: url('');
+  }
+  .bg-\[url\(\'\/a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/ia6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/ia6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/ima6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/ima6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/imaa6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/imaa6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/imaga6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/imaga6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/imagea6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/imagea6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/images\/a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/images/a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/imagesa6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/imagesa6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/pax-mages\'\)\] {
+    background-image: url('/pax-mages');
+  }
+  .bg-\[url\(\'\/pax-mages\/\'\)\] {
+    background-image: url('/pax-mages/');
+  }
+  .bg-\[url\(\'\/pax-mages\/C\:\\Users\\User\\Desktop\\soft-hub\\src\\pax-mages\\a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/pax-mages/C:\Users\User\Desktop\soft-hub\src\pax-mages\a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'\/pax-mages\/a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('/pax-mages/a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'C\:\\Users\\User\\Desktop\\soft-hub\\src\\pax-mages\\a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('C:\Users\User\Desktop\soft-hub\src\pax-mages\a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07\.jpg\'\)\] {
+    background-image: url('a6bb73dcd5adaf73182cbc5c4d77cafb6ece1d07.jpg');
+  }
+  .bg-\[url\(\'p\'\)\] {
+    background-image: url('p');
+  }
+  .bg-\[url\(\'pax\'\)\] {
+    background-image: url('pax');
+  }
+  .bg-\[url\(\'pax-\'\)\] {
+    background-image: url('pax-');
+  }
+  .bg-\[url\(\'pax-ma\'\)\] {
+    background-image: url('pax-ma');
+  }
+  .bg-\[url\(\'pax-mag\'\)\] {
+    background-image: url('pax-mag');
+  }
+  .bg-\[url\(\'pax-mage\'\)\] {
+    background-image: url('pax-mage');
+  }
+  .bg-\[url\(\'pax-mages\'\)\] {
+    background-image: url('pax-mages');
+  }
+  .bg-\[url\(\)\] {
+    background-image: url();
+  }
+  .bg-cover {
+    background-size: cover;
+  }
+  .bg-center {
+    background-position: center;
+  }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
+  }
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-border-style: solid;
+      --tw-outline-style: solid;
+    }
+  }
+}
